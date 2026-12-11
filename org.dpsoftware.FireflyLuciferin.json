@@ -144,8 +144,8 @@
           "only-arches": [
             "x86_64"
           ],
-          "url": "https://github.com/sblantipodi/firefly_luciferin/releases/download/v3.0.5/FireflyLuciferinLinux.deb",
-          "sha256": "5dd5826faa528790981f7df753fd432a6ed391ba5d5a32aa81da6f6b2e7ce8e5",
+          "url": "https://www.dpsoftware.org/host/FireflyLuciferinLinux.deb",
+          "sha256": "173d59b8feff4870af56e10a5ab2273c28936c59ba2f67107e8c5dedf4e40f8b",
           "dest-filename": "FireflyLuciferinLinux.deb"
         },
         {
@@ -153,8 +153,8 @@
           "only-arches": [
             "aarch64"
           ],
-          "url": "https://github.com/sblantipodi/firefly_luciferin/releases/download/v3.0.5/FireflyLuciferinLinux_arm64.deb",
-          "sha256": "9892d45f66e15ac5feafaddec719563579d2838d2a102b4d7dc49149a43e6273",
+          "url": "https://www.dpsoftware.org/host/FireflyLuciferinLinux_arm64.deb",
+          "sha256": "fa7a938a94a5952a7c71e6910bf2c1d6bddf9b42ecd1316b9d82c0bb1ea7d095",
           "dest-filename": "FireflyLuciferinLinux.deb"
         },
         {
