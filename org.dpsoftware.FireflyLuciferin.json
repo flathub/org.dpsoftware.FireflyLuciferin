@@ -145,7 +145,7 @@
             "x86_64"
           ],
           "url": "https://www.dpsoftware.org/host/FireflyLuciferinLinux.deb",
-          "sha256": "3c46b3dfdeb1750d960094bdec47128d49281f188b836348d29889923e3af2e5",
+          "sha256": "f38bc53fe6af1237948271f25a58a7dffda00aa876ca9fcbf24ce474576e309c",
           "dest-filename": "FireflyLuciferinLinux.deb"
         },
         {
@@ -154,7 +154,7 @@
             "aarch64"
           ],
           "url": "https://www.dpsoftware.org/host/FireflyLuciferinLinux_arm64.deb",
-          "sha256": "68cbfe396af3ba1b9426e88a759de5daa6b82f199294bab3751f43c862b75b3b",
+          "sha256": "b307642484f696437b2c887a8cb80e242246ebd2d4f9d836f7edd14469395ed8",
           "dest-filename": "FireflyLuciferinLinux.deb"
         },
         {
